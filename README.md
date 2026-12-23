@@ -49,14 +49,14 @@ For Analysis I have imported the given files into Power Query Editor
  **Data Modeling**
 
   Relationship 1: List of Orders and Order Details
-  Common Column: Order ID
-  Cardinality: One-to-Many (1:*)
-  Relationship Status: Active
+  * Common Column: Order ID
+  * Cardinality: One-to-Many (1:*)
+  * Relationship Status: Active
 
   Relationship 2: Order Details and Sales Target
-  Common Column: Category
-  Cardinality: Many-to-Many (:) as automatically detected by Power BI.
-  Relationship Status: Active
+  * Common Column: Category
+  * Cardinality: Many-to-Many (:) as automatically detected by Power BI.
+  * Relationship Status: Active
 
 
   These operations helped to prepare the e-commerce sales data for further analysis and visualization in Power BI.
